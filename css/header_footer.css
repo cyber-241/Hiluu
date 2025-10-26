@@ -1,0 +1,253 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --main-color-cus: RGB(0, 235, 74);
+}
+
+body {
+    background-color: RGB(18, 18, 26);
+    color: white;
+    position: relative;
+}
+
+.input-group {
+    width: 20%;
+}
+
+.nav-link,
+.bg-cus,
+.dropdown-menu,
+.navbar-nav .nav-link {
+    color: white;
+    font-size: 20px;
+}
+
+.navbar-brand {
+    color: var(--main-color-cus);
+    font-weight: bold;
+    font-size: 35px;
+}
+
+    .navbar-brand:hover {
+        color: green;
+    }
+
+.bg-cus {
+    background-color: transparent;
+    font-size: 16px;
+}
+
+.navbar-nav .nav-link.show {
+    color: var(--main-color-cus);
+}
+
+.btn-cus {
+    margin: 0 5px;
+    color: white;
+}
+
+    .btn-cus:hover {
+        background-color: rgba(128, 128, 128, 0.3);
+    }
+
+.sticky-active {
+    background-color: RGB(10, 12, 16) !important;
+    transition: background-color 0.3s;
+}
+
+#mainNavbar {
+    transition: background-color 0.8s ease, box-shadow 0.3s ease;
+}
+
+.dropdown-menu .dropdown-item:hover {
+    opacity: 0.7;
+}
+
+.nav-link:hover {
+    color: var(--main-color-cus);
+}
+
+.dropdown-toggle .show {
+    color: var(--main-color-cus);
+}
+
+.acc {
+    display: none;
+    position: absolute;
+    background-color: white;
+    padding: 4px;
+    border-radius: 5px;
+    transform: translateX(-35%);
+}
+
+    .acc .dropdown-item {
+        padding: 4px 0;
+    }
+
+    .acc .nav-link {
+        color: black;
+        padding: 5px;
+        font-size: 14px;
+    }
+
+        .acc .nav-link:hover {
+            color: var(--main-color-cus);
+        }
+
+@media (max-width: 991px) {
+    .navbar-brand {
+        font-size: 25px;
+    }
+
+    .input-group {
+        width: 40%;
+    }
+
+    .btn-cus p {
+        display: none;
+    }
+
+    #mainNavbar {
+        position: sticky;
+        top: 0;
+        left: 0;
+        right: 0;
+        margin: 0;
+        padding: 10px 0;
+    }
+
+    .carousel-indicators [data-bs-target] {
+        width: 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    .navbar {
+        padding-top: 5px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .navbar-toggler {
+        background-color: white;
+        font-size: 13px;
+        padding: 5px 8px;
+    }
+
+    .dropdown-menu.show {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+        .dropdown-menu.show.acc {
+            display: flex;
+            flex-direction: column;
+            transform: translateX(0);
+        }
+
+    .input-group {
+        width: 60%;
+    }
+
+    #navbarSupportedContent {
+        background-color: rgb(46, 52, 64);
+        color: white;
+        padding: 5px;
+    }
+}
+
+@media (max-width: 577px) {
+    .navbar {
+        padding: 5px 0;
+    }
+
+    .nav-item {
+        color: white;
+    }
+
+    .input-group {
+        width: 50%;
+    }
+}
+
+
+footer {
+    background: #111;
+    color: #fff;
+    padding: 40px 110px 20px;
+    margin-top: 100px;
+}
+
+.footer-right {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+footer .nav-link {
+    color: var(--main-color-cus);
+    font-size: 20px;
+}
+
+    footer .nav-link:hover {
+        color: green;
+    }
+
+.footer-description {
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.footer-column h4 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.footer-social-icons a {
+    font-size: 18px;
+    transition: color 0.3s ease;
+    margin-right: 5px;
+}
+
+    .footer-social-icons a:hover {
+        color: #00ff44;
+    }
+
+@media (max-width: 991px) {
+    footer {
+        padding: 40px 80px 20px;
+    }
+
+        footer .nav-link {
+            font-size: 18px;
+        }
+}
+
+@media (max-width: 767px) {
+    footer {
+        padding: 40px 40px 20px;
+        font-size: 12px;
+    }
+
+        footer .nav-link {
+            font-size: 17px;
+        }
+}
+
+@media (max-width: 577px) {
+    footer {
+        font-size: 10px;
+        padding: 40px 15px 20px;
+    }
+
+        footer .nav-link {
+            font-size: 16px;
+        }
+}
